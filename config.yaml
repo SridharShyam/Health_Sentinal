@@ -1,0 +1,34 @@
+paths:
+  data_raw: "data/raw/"
+  data_processed: "data/processed/"
+  models_saved: "models/saved/"
+  unified_csv: "data/processed/unified_health.csv"
+
+model_params:
+  random_forest:
+    n_estimators: 200
+    max_depth: 10
+    min_samples_split: 5
+    min_samples_leaf: 2
+    class_weight: "balanced"
+    random_state: 42
+
+diet_constraints:
+  diabetes:
+    mild_gi_max: 55
+    mild_sugar_max: 10
+    moderate_gi_max: 45
+    moderate_carbs_max: 45
+    severe_gi_max: 35
+    severe_carbs_max: 30
+  hypertension:
+    sodium_max: 400
+  ckd:
+    moderate_severe_phosphorus_max: 200
+    moderate_severe_potassium_max: 300
+    moderate_severe_protein_max: 10
+  heart:
+    moderate_severe_sat_fat_max: 3
+  obesity:
+    calories_max: 300
+    fiber_min: 4
